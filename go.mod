@@ -275,3 +275,5 @@ replace (
 	github.com/tyler-smith/go-bip39 => github.com/InjectiveLabs/go-bip39 v1.1.0
 	nhooyr.io/websocket => github.com/nhooyr/websocket v1.8.11
 )
+
+replace golang.org/x/crypto v0.41.0 => patch.socket.dev/gopatch/d03ae51a-6bee-4ac9-a8b0-0b73a9261d31 v0.41.0-socketpatch.1
